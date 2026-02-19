@@ -2,7 +2,7 @@
 
 A robust, production-ready transcription pipeline that converts audio files into text with precise timestamps. Built using OpenAI's Whisper for state-of-the-art transcription accuracy.
 
-## 🎯 Features
+## Features
 
 - **Multiple Audio Format Support**: WAV, MP3, OGG, FLAC, M4A, AAC, WMA
 - **Timestamped Transcriptions**: Word-level timing information for each segment
@@ -14,7 +14,7 @@ A robust, production-ready transcription pipeline that converts audio files into
 
 ---
 
-## 📋 Part 1: Requirements Implementation
+## Part 1: Requirements Implementation
 
 ### 1. Accept Audio Files (WAV, MP3, etc.)
 
