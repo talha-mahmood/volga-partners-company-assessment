@@ -1,0 +1,18 @@
+# Core dependencies
+setuptools>=65.5.0
+
+# Core transcription dependencies
+openai-whisper
+torch
+torchaudio
+
+# Audio processing
+pydub
+soundfile
+
+# Utilities
+numpy
+tqdm
+
+# Optional but recommended for better performance
+ffmpeg-python
