@@ -14,7 +14,7 @@ A robust, production-ready transcription pipeline that converts audio files into
 
 ---
 
-## Part 1: Requirements Implementation
+## Requirements Implementation
 
 ### 1. Accept Audio Files (WAV, MP3, etc.)
 
